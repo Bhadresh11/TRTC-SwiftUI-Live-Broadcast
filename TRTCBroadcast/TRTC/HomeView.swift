@@ -18,7 +18,7 @@ struct HomeView: View {
             ) {
 
                 NavigationLink(
-                    "Broadcaster"
+                    "Model Broadcaster"
                 ) {
                     BroadcasterView()
                 }
